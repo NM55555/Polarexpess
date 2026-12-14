@@ -61,14 +61,7 @@
     const cover = document.getElementById("cover");
 
     function playVideo() {
-      cover.outerHTML = `
-        <iframe
-          src="https://www.youtube.com/embed/Lu7a2YDX1Ro?autoplay=1&playsinline=1&origin=https%3A%2F%2Fnm55555.github.io"
-          title="The Polar Express"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allowfullscreen
-        ></iframe>`;
+      window.location.href = "https://www.youtube.com/watch?v=Lu7a2YDX1Ro";
     }
 
     cover.addEventListener("click", playVideo);
