@@ -17,13 +17,7 @@
       width: 100%;
       height: 100%;
       position: relative;
-      background-color: #000;
-      background-image:
-        url("https://i.ytimg.com/vi/Lu7a2YDX1Ro/maxresdefault.jpg"),
-        url("https://i.ytimg.com/vi/Lu7a2YDX1Ro/hqdefault.jpg");
-      background-position: center;
-      background-size: cover;
-      background-repeat: no-repeat;
+      background: #000 url("https://i.ytimg.com/vi/Lu7a2YDX1Ro/maxresdefault.jpg") center / cover no-repeat;
     }
 
     #play {
@@ -69,7 +63,7 @@
     function playVideo() {
       cover.outerHTML = `
         <iframe
-          src="https://www.youtube.com/embed/Lu7a2YDX1Ro?autoplay=1&playsinline=1"
+          src="https://www.youtube-nocookie.com/embed/Lu7a2YDX1Ro?autoplay=1"
           title="The Polar Express"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
           referrerpolicy="strict-origin-when-cross-origin"
